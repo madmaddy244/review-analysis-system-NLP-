@@ -8,7 +8,8 @@
 
 ![Status](https://img.shields.io/badge/Status-Active-brightgreen)
 ![Offline](https://img.shields.io/badge/Mode-Fully%20Offline-blue)
-![Tech](https://img.shields.io/badge/Tech-React%20%2B%20Vite-purple)
+![React](https://img.shields.io/badge/React-18-61dafb)
+![TypeScript](https://img.shields.io/badge/TypeScript-5.9-3178c6)
 ![Algorithm](https://img.shields.io/badge/Algorithm-Naive%20Bayes-orange)
 
 </div>
@@ -42,22 +43,46 @@ Everything runs **100% locally in your browser** — no internet required after 
 
 ## 🚀 Quick Start
 
-See **[docs/SETUP.md](docs/SETUP.md)** for the complete step-by-step setup guide.
+See **[docs/SETUP.md](docs/SETUP.md)** for the complete step-by-step guide.
 
-**Summary:**
 ```bash
-# 1. Install Node.js from https://nodejs.org
-# 2. Install pnpm
+# 1. Install Node.js → https://nodejs.org  (choose LTS)
+
+# 2. Install pnpm (package manager)
 npm install -g pnpm
 
-# 3. Install dependencies
+# 3. Install project dependencies
 pnpm install
 
-# 4. Run the app
+# 4. Start the app
 pnpm --filter @workspace/review-analysis run dev
 
-# 5. Open browser → http://localhost:5173
+# 5. Open your browser
+#    → http://localhost:5173
 ```
+
+---
+
+## 🧰 Tech Stack at a Glance
+
+| Category | Technology | Purpose |
+|----------|-----------|---------|
+| **Language** | TypeScript 5.9 | All application code |
+| **Language** | CSS3 | Custom animations & keyframes |
+| **UI Framework** | React 18 | Component-based interface |
+| **Build Tool** | Vite 5 | Dev server + production bundler |
+| **Styling** | Tailwind CSS 4 | Utility-first styling |
+| **Animations** | Framer Motion | Spring physics, page transitions, particle effects |
+| **Charts** | Recharts 2 | Bar, Pie, Radar, and Line charts |
+| **UI Primitives** | Radix UI | Accessible dropdowns, dialogs, tabs |
+| **Icons** | Lucide React | SVG icon library |
+| **Routing** | Wouter | Lightweight client-side routing |
+| **State** | TanStack React Query | Async state management |
+| **Validation** | Zod | Runtime type validation |
+| **ML Engine** | Custom (TypeScript) | Hand-written Naive Bayes classifier |
+| **Package Manager** | pnpm 9 | Dependency & monorepo management |
+
+> See **[docs/TECH_STACK.md](docs/TECH_STACK.md)** for the complete breakdown of every library, why it was chosen, and how it is used.
 
 ---
 
@@ -66,20 +91,47 @@ pnpm --filter @workspace/review-analysis run dev
 ```
 /
 ├── artifacts/
-│   └── review-analysis/        ← Main web application
+│   └── review-analysis/           ← Main web application
 │       ├── src/
-│       │   ├── pages/          ← All 6 dashboard pages
-│       │   ├── components/     ← Reusable UI components
-│       │   └── lib/            ← Naive Bayes engine (naiveBayes.ts)
-│       ├── package.json
-│       └── vite.config.ts
-├── docs/
-│   ├── SETUP.md                ← Full setup guide (READ THIS)
-│   ├── TROUBLESHOOTING.md      ← Common errors & fixes
-│   └── COLLEGE_PRESENTATION.md ← Viva talking points
-├── README.md                   ← This file
-└── pnpm-workspace.yaml
+│       │   ├── pages/             ← 6 dashboard pages
+│       │   │   ├── HomePage.tsx
+│       │   │   ├── PreprocessingPage.tsx
+│       │   │   ├── BatchPage.tsx
+│       │   │   ├── TrainPage.tsx
+│       │   │   ├── InsightsPage.tsx
+│       │   │   └── AboutPage.tsx
+│       │   ├── components/        ← Reusable UI components
+│       │   │   ├── Sidebar.tsx
+│       │   │   ├── SentimentBadge.tsx
+│       │   │   └── ProbabilityChart.tsx
+│       │   ├── lib/
+│       │   │   └── naiveBayes.ts  ← Core ML engine (Bayesian classifier)
+│       │   ├── App.tsx
+│       │   ├── index.css          ← Global styles + animations
+│       │   └── main.tsx
+│       ├── package.json           ← App dependencies
+│       └── vite.config.ts         ← Vite configuration
+│
+├── docs/                          ← All documentation
+│   ├── SETUP.md                   ← Step-by-step setup guide ← START HERE
+│   ├── TECH_STACK.md              ← Full list of languages & libraries
+│   ├── TROUBLESHOOTING.md         ← Common errors & fixes
+│   └── COLLEGE_PRESENTATION.md   ← Viva questions & answers
+│
+├── README.md                      ← This file
+└── pnpm-workspace.yaml            ← Monorepo configuration
 ```
+
+---
+
+## 📚 Documentation
+
+| File | Description |
+|------|-------------|
+| [docs/SETUP.md](docs/SETUP.md) | Full setup guide — install Node.js, pnpm, run the app |
+| [docs/TECH_STACK.md](docs/TECH_STACK.md) | Every language, library & tool with explanations |
+| [docs/TROUBLESHOOTING.md](docs/TROUBLESHOOTING.md) | Common errors and how to fix them |
+| [docs/COLLEGE_PRESENTATION.md](docs/COLLEGE_PRESENTATION.md) | Viva prep — Q&A, demo script, algorithm explanation |
 
 ---
 
@@ -90,9 +142,9 @@ Key talking points:
 - **Theorem**: P(C|X) ∝ P(X|C) × P(C)
 - **Preprocessing**: Tokenization → Stop Word Removal → Stemming
 - **Evaluation**: Accuracy, Precision, Recall, F1 Score, Confusion Matrix
-- **Why Naive Bayes?**: Fast, interpretable, works offline, great for text
+- **Why Naive Bayes?**: Fast, interpretable, works fully offline, great baseline for text classification
 
-See **[docs/COLLEGE_PRESENTATION.md](docs/COLLEGE_PRESENTATION.md)** for full viva preparation.
+See **[docs/COLLEGE_PRESENTATION.md](docs/COLLEGE_PRESENTATION.md)** for the full viva preparation guide.
 
 ---
 
