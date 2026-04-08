@@ -1,0 +1,232 @@
+build windows application on a review analysis system for collage project where the analysis uses baysisan theorm in finding the review and need to have Build a fully offline, highly graphical Windows desktop application for a college mini project titled:
+
+"Review Analysis System – Sentiment Classification using Naive Bayes (Bayesian Probability Theorem)"
+
+🎯 CORE REQUIREMENTS:
+
+The entire application must run LOCALLY (no internet, no external APIs).
+
+All processing, prediction, and training must happen on the user's machine.
+
+🧠 BACKEND (PYTHON ONLY):
+
+Use Python for all core logic:
+
+Libraries:
+scikit-learn → Multinomial Naive Bayes
+
+NLTK → preprocessing (tokenization, stopwords, stemming)
+
+pandas → dataset handling
+
+joblib → save/load model
+
+Implement:
+✔ Text cleaning
+
+✔ Tokenization
+
+✔ Stopword removal
+
+✔ Training with dataset
+
+✔ Prediction using Naive Bayes
+
+✔ Probability calculation:
+
+P(C|X) ∝ P(X|C) * P(C)
+Backend must run locally using:
+
+FastAPI or Flask (localhost only)
+
+🎨 FRONTEND (HIGHLY GRAPHICAL UI):
+
+Build a modern dashboard-style UI similar to premium analytics apps.
+
+Use:
+React.js
+
+Tailwind CSS
+
+Chart.js / Recharts
+
+Design (match the provided UI style):
+
+LEFT SIDEBAR:
+
+Home & Quick Predict
+
+Preprocessing Explorer
+
+Batch Analysis
+
+Train & Evaluate
+
+Model Insights
+
+MAIN PANEL:
+
+HEADER:
+
+Title: "Review Analysis System"
+
+Subtitle: "Sentiment Classification using Naive Bayes"
+INPUT SECTION:
+
+Large text input box (multi-line)
+
+Dropdown:
+Movie Review
+
+Product Review
+
+General Text
+
+Button:
+"Analyze Sentiment" (highlighted)
+
+RIGHT PANEL:
+
+Quick Examples:
+
+Dropdown (Positive / Negative)
+
+Load Example button
+
+📊 RESULTS SECTION:
+
+Display clearly:
+
+Predicted Sentiment (BIG TEXT: Positive / Negative / Neutral)
+
+Confidence Score (%)
+
+Review Length (word count)
+
+Sentiment Badge:
+
+Green → Positive
+
+Red → Negative
+
+Blue → Neutral
+
+📈 VISUALIZATION:
+
+Bar Chart:
+
+Title: "Sentiment Probability Distribution (Bayesian Posterior)"
+Positive %
+
+Neutral %
+
+Negative %
+
+🧪 TRAINING FEATURES:
+
+Upload CSV file:
+
+Format: review, sentiment
+Train Model button
+
+Show:
+✔ Accuracy
+
+✔ Confusion Matrix
+
+✔ Training summary
+
+🔍 EXTRA PAGES:
+
+Preprocessing Explorer:
+
+Show:
+Original text
+
+Tokenized words
+
+After stopword removal
+
+After stemming
+
+Batch Analysis:
+
+Upload CSV
+
+Predict all reviews
+
+Download results
+
+Model Insights:
+
+Top words per class
+
+Word frequency charts
+
+Likelihood visualization
+
+Convert to Windows .exe:
+
+✔ Electron Builder OR PyInstaller
+
+📁 PROJECT STRUCTURE:
+
+/app
+
+/frontend (React UI)
+
+/backend (Python API)
+
+/model
+
+/data
+
+/assets
+
+📦 OUTPUT REQUIRED:
+
+Full working code (frontend + backend)
+
+Sample dataset
+
+requirements.txt
+
+package.json
+
+Step-by-step setup guide
+
+How to build .exe file
+
+🎓 FOR COLLEGE (IMPORTANT):
+
+Include explanation:
+
+What is Naive Bayes
+
+How Bayesian theorem is used:
+
+P(C|X) ∝ P(X|C) * P(C)
+Why it is good for text classification
+
+🎨 DESIGN GOAL:
+
+Dark theme
+
+Clean layout
+
+Smooth animations
+
+Professional dashboard feel
+
+Similar to modern analytics software
+
+Ensure the entire system is:
+
+✔ Fully offline
+
+✔ Fast
+
+✔ Modular
+
+✔ Easy to present in viva
+
